@@ -1,4 +1,4 @@
-# 💸 SplitWise Backend Clone
+# 💸 Gpay Split Backend - With Extra features
 
 <div align="center">
 
